@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>🌤️ Weather App</h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name..." />
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div id="weatherInfo" class="weather-card">
+            <div class="city-name" id="cityName">--</div>
+            <div class="date" id="currentDate">--</div>
+            <div class="weather-icon">
+                <i class="fas fa-cloud-sun" id="weatherIcon"></i>
+            </div>
+            <div class="temperature" id="temperature">--°C</div>
+            <div class="weather-condition" id="condition">--</div>
+            <div class="extra-details">
+                <div class="detail">
+                    <i class="fas fa-wind"></i>
+                    <span id="windSpeed">-- km/h</span>
+                </div>
+                <div class="detail">
+                    <i class="fas fa-tint"></i>
+                    <span id="humidity">--%</span>
+                </div>
+                <div class="detail">
+                    <i class="fas fa-compress-alt"></i>
+                    <span id="pressure">-- hPa</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="error" id="errorMsg"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
